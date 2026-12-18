@@ -18,7 +18,7 @@ import Bolt from '@/components/Bolt.astro';
     'Materials Science',
     'ISEF 2025',
   ]}
-  overview="A desktop system combining pultrusion and extrusion into a single machine — recycling PET bottle waste and 3D-printing purge material into additive-manufacturing filament within commercial tolerances, at roughly one-tenth the commercial cost. Built in an at-home workshop over 800 hours, without formal training, using basic tools."
+  overview="A desktop system combining pultrusion and extrusion into a single machine, recycling PET bottle waste and 3D-printing purge material into additive-manufacturing filament at roughly one-tenth the commercial cost. Built in an at-home workshop over 800 hours, without formal training, using basic tools."
   specs={[
     { key: 'Development time',     value: '800+ hrs' },
     { key: 'Months of build',      value: '8' },
@@ -42,16 +42,16 @@ import Bolt from '@/components/Bolt.astro';
       <div class="two-col">
         <div>
           <p class="body-text">
-            PET (polyethylene terephthalate) plastic — the material in every clear water bottle —
+            PET (polyethylene terephthalate) plastic, the material in every clear water bottle,
             is one of the most ubiquitous waste streams on the planet. It's also technically
-            recyclable. But in practice, the energy cost and equipment required to re-process it
+            recyclable, but in practice the energy cost and equipment required to re-process it
             into something useful makes small-scale recycling impractical for individuals and
             schools.
           </p>
           <p class="body-text">
             On the other side of the lab bench: commercial 3D-printing filament costs $20–30/kg,
-            and every time a printer changes colors it purges material — hundreds of grams of
-            clean plastic discarded as waste. No affordable consumer path existed to close
+            and every time a printer changes colors it purges material (hundreds of grams of
+            clean plastic discarded as waste). No affordable consumer path existed to close
             that loop.
           </p>
           <p class="body-text">
@@ -117,14 +117,14 @@ import Bolt from '@/components/Bolt.astro';
           <p class="body-text">
             Standard filament recycling uses re-extrusion: melt plastic, push it through a die,
             cool it, spool it. The problem is that each thermal cycle degrades the material and
-            consumes significant energy for repeated heating. I developed a different approach —
-            a novel combination of extrusion and pultrusion that processes material in a single
+            consumes significant energy for repeated heating. I developed a different approach, a novel
+            combination of extrusion and pultrusion that processes material in a single
             pass, reducing thermal cycles and the energy overhead that goes with them.
           </p>
 
           <p class="body-text">
-            The result is a machine with seven integrated sub-systems — spanning electrical,
-            mechanical, and chemical engineering — designed entirely in Fusion 360, with 30+
+            The result is a machine with seven integrated sub-systems (spanning electrical,
+            mechanical, and chemical engineering) designed entirely in Fusion 360, with 30+
             manufactured parts and 50+ iterated components. Every sub-system had to communicate
             with the others precisely; a tolerance failure in one propagated through the whole
             chain.
@@ -183,7 +183,7 @@ import Bolt from '@/components/Bolt.astro';
 
       <p class="body-text" style="max-width:640px; margin-bottom:2rem;">
         All figures measured against standard extrusion and re-extrusion baseline processes.
-        Filament diameter tested against commercial specification of ±0.05&thinsp;mm.
+        Filament diameter measured with calipers reading to 0.001&thinsp;in., against Bambu Lab PLA as the control.
       </p>
 
       <div class="results-table" role="table" aria-label="Quantitative results">
@@ -207,8 +207,8 @@ import Bolt from '@/components/Bolt.astro';
 
         <div class="results-row" role="row">
           <span class="results-metric" role="rowheader">Filament Tolerance</span>
-          <span class="results-value gold" role="cell">100% within spec</span>
-          <span class="results-note" role="cell">Meets commercial ±0.05&thinsp;mm diameter standard</span>
+          <span class="results-value gold" role="cell">±0.129&thinsp;mm</span>
+          <span class="results-note" role="cell">On shredded purge material; ±0.087&thinsp;mm for the Bambu Lab PLA control</span>
         </div>
 
         <div class="results-row" role="row">
@@ -255,18 +255,17 @@ import Bolt from '@/components/Bolt.astro';
           <p class="body-text">
             The machine was built with basic tools in a garage workshop in Wrentham, without
             formal training in machining, electronics design, or chemical engineering. Every
-            sub-system was learned from scratch — datasheets, research papers, trial runs,
-            and a lot of iterations that didn't work.
+            sub-system was learned from scratch (datasheets, research papers, trial runs,
+            and a lot of iterations that didn't work).
           </p>
           <p class="body-text">
-            The 50+ component revisions aren't a design flaw — they're the record of a real
-            engineering process. Each failure pointed to something specific: a tolerance that
+            The 50+ component revisions are the record of a real engineering process. Each failure pointed to something specific: a tolerance that
             was off, a thermal property I hadn't accounted for, a mechanical interface that
             needed redesign. I documented everything, because if the process isn't documented,
             it didn't happen.
           </p>
           <p class="body-text">
-            8 months. Consecutive all-nighters. Missed weekends. The machine took that long
+            The machine took eight months of consecutive all-nighters and missed weekends
             to get right, and it was worth the time.
           </p>
 

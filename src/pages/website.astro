@@ -9,25 +9,25 @@ const processes = [
     name:    'CNC Mill',
     page:    'Home',
     color:   '#d4a044',
-    desc:    'The home nameplate is milled from virtual brass stock — a raster-scan toolhead rips across, dropping copper chips and leaving the text machined into metal.',
+    desc:    'The home nameplate is milled from virtual brass stock by a raster-scan toolhead that rips across, dropping copper chips and leaving the text machined into metal.',
   },
   {
     name:    'SLS Sinter',
     page:    'About',
     color:   '#b0a0a0',
-    desc:    'PA-12 nylon powder bed receives a laser contour pass then rotating-angle hatch fill, layer by layer. A recoater blade sweeps, then an air-jet clears to reveal the sintered letters.',
+    desc:    'PA-12 nylon powder bed receives a laser contour pass then rotating-angle hatch fill, layer by layer, before a recoater blade sweeps and an air-jet clears to reveal the sintered letters.',
   },
   {
     name:    'SLA Resin',
     page:    'Research',
     color:   '#9060e0',
-    desc:    'An amber resin vat is cured by a violet UV laser — contour trace, then crosshatch fill. A wiper blade sweeps between layers. Gravity drain pulls the resin down, leaving the letters behind.',
+    desc:    'An amber resin vat is cured by a violet UV laser (contour trace, then crosshatch fill), a wiper blade sweeps between layers, and gravity drain pulls the resin down, leaving the letters behind.',
   },
   {
     name:    'FDM Print',
     page:    'Equipment',
     color:   '#c07030',
-    desc:    'A full toolhead — PTFE tube, carriage, brass heater block, fan duct — deposits a slow perimeter bead, then accelerates through speed-ramped rectilinear infill at up to 8× speed.',
+    desc:    'A full toolhead (PTFE tube, carriage, brass heater block, fan duct) deposits a slow perimeter bead, then accelerates through speed-ramped rectilinear infill at up to 8× speed.',
   },
   {
     name:    'PCB Etch',
@@ -39,7 +39,7 @@ const processes = [
     name:    'Anodize',
     page:    'Website',
     color:   '#c07030',
-    desc:    'Bare brushed-aluminium letters are immersed — electrolysis bubbles rise, a wavy dye front floods left-to-right absorbing into the metal, and a satin iridescent finish settles.',
+    desc:    'Bare brushed-aluminium letters are immersed as electrolysis bubbles rise, a wavy dye front floods left-to-right absorbing into the metal, and a satin iridescent finish settles.',
   },
 ];
 
@@ -96,8 +96,8 @@ const tokens = [
       </div>
       <div class="origin-grid">
         <div class="origin-text">
-          <p>The physical card — precision-machined from 6061 aluminium, type-II black anodised, laser-engraved with gold fill, copper QR inlay press-fit — dictated every design decision on this site.</p>
-          <p>The black anodised surface became <code>--graphite</code>. The laser-engraved gold text became <code>--gold</code>. The copper QR inlay became <code>--copper</code>. The recessed bolt pattern in the card's corners became the <code>&lt;Bolt /&gt;</code> component. The structural strut lattice machined into the card face became the <code>&lt;Lattice /&gt;</code> background animation.</p>
+          <p>The physical card (precision-machined from 6061 aluminium, type-II black anodised, laser-engraved with gold fill, copper QR inlay press-fit) dictated every design decision on this site.</p>
+          <p>The black anodised surface became <code>--graphite</code>, the laser-engraved gold text became <code>--gold</code>, and the copper QR inlay became <code>--copper</code>. The recessed bolt pattern in the card's corners became the <code>&lt;Bolt /&gt;</code> component, and the structural strut lattice machined into the card face became the <code>&lt;Lattice /&gt;</code> background animation.</p>
           <p>No colour, component, or animation was added without asking: <em>could this have been milled, sintered, etched, or anodised?</em></p>
         </div>
         <div class="origin-spec">
@@ -125,7 +125,7 @@ const tokens = [
           <h2 class="section-title">Manufacturing Animations</h2>
         </AnodizeText>
       </div>
-      <p class="section-intro">Each major heading on this site triggers a process-authentic manufacturing animation when it scrolls into view. All six are built with the Canvas 2D API — no WebGL, no libraries — using the Range API to extract pixel-accurate letter masks from the live DOM.</p>
+      <p class="section-intro">Each major heading on this site triggers a process-authentic manufacturing animation when it scrolls into view. All six are built with the Canvas 2D API (no WebGL, no libraries), using the Range API to extract pixel-accurate letter masks from the live DOM.</p>
       <div class="process-grid">
         {processes.map(p => (
           <div class="process-card">
